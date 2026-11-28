@@ -46,9 +46,9 @@ export default function Navbar({ onLogout, children }: NavbarProps) {
 
     const ui = useUI();
 
-console.log("UI context value:", ui);
+    console.log("UI context value:", ui);
 
-const { confirmAction } = ui;
+    const { confirmAction } = ui;
 
     const handleLogout = async () => {
         const confirmed = await confirmAction({
@@ -57,7 +57,7 @@ const { confirmAction } = ui;
             confirmText: "Yes, Logout",
             cancelText: "No",
         });
-console.log("logout")
+        console.log("logout")
         if (confirmed) {
             onLogout();
             navigate("/", { replace: true });
@@ -121,13 +121,7 @@ console.log("logout")
             <div className="h-screen min-w-0 md:ml-[240px]">
                 {/* Fixed Header */}
                 <header className="fixed left-0 right-0 top-0 z-20 flex h-[60px] items-center gap-4 border-b border-slate-100 bg-white px-4 sm:px-6 md:left-[240px]">
-                    {/* <div className="flex h-9 w-full max-w-[320px] items-center gap-2 rounded-md border border-slate-200 px-3">
-                        <Search size={16} className="shrink-0 text-slate-400" />
-                        <input
-                            placeholder="Search employees..."
-                            className="w-full bg-transparent text-xs outline-none placeholder:text-slate-400"
-                        />
-                    </div> */}
+
 
                     <div className="ml-auto flex items-center gap-3">
                         <button
