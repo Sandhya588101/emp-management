@@ -8,10 +8,11 @@ import {
 } from "react-router-dom";
 
 import Navbar from "./components/Navbar";
-import SignIn from "./pages/SignIn";
-import SignUp from "./pages/SignUp";
-import Dashboard from "./pages/Dashboard";
+import SignIn from "./pages/authentication/SignIn";
+import SignUp from "./pages/authentication/SignUp";
+import Dashboard from "./pages/dashboard/Dashboard";
 import { UIProvider } from "./context/UiContext";
+import Employees from "./pages/employees/Employees";
 // import Employees from "./pages/Employees";
 // import Departments from "./pages/Departments";
 // import Attendance from "./pages/Attendance";
@@ -56,6 +57,9 @@ function App() {
                   element={<Navigate to="/dashboard" replace />}
                 />
                 <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/employees" element={<Employees />} />
+                {/* <Route path="/employees/add" element={<AddEmployee />} />
+                <Route path="/employees/edit/:id" element={<EditEmployee />} /> */}
                 {/* <Route path="/employees" element={<Employees />} />
               <Route path="/departments" element={<Departments />} />
               <Route path="/attendance" element={<Attendance />} />

@@ -9,7 +9,7 @@ import {
   BriefcaseBusiness,
   UserRound,
 } from "lucide-react";
-import { getEmployees } from "../ds/Employee";
+import { getEmployees } from "../../ds/Employee";
 
 interface Employee {
   _id?: string;

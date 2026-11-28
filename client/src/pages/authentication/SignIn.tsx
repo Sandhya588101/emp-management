@@ -2,7 +2,7 @@
 import { useState, type FormEvent } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { Users, Mail, Lock, Eye, EyeOff } from "lucide-react";
-import { signIn } from "../ds/Auth";
+import { signIn } from "../../ds/Auth";
 
 interface SignInProps {
   login: () => void;

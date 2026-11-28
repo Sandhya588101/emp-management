@@ -2,7 +2,7 @@
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { Users, Eye, EyeOff } from "lucide-react";
-import { signUp } from "../ds/Auth";
+import { signUp } from "../../ds/Auth";
 
 interface SignUpForm {
   name: string;

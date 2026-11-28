@@ -67,7 +67,7 @@ console.log("logout")
 
 
     return (
-        <div className="h-screen w-full overflow-hidden bg-[#f3f5fa] text-slate-800">
+        <div className="h-screen w-full overflow-hidden bg-slate-100 text-slate-800">
             {/* Fixed Sidebar */}
             <aside className="fixed inset-y-0 left-0 z-30 hidden w-[240px] flex-col border-r border-slate-100 bg-white px-3 py-6 md:flex">
                 <div className="mb-10 flex items-center gap-2 px-2">
@@ -104,13 +104,13 @@ console.log("logout")
 
 
                 <div className="mt-auto pt-10">
-                    <p className="mb-3 px-3 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
+                    {/* <p className="mb-3 px-3 text-[10px] font-semibold uppercase tracking-wider text-slate-400">
                         Account
-                    </p>
+                    </p> */}
 
                     <button
                         onClick={handleLogout}
-                        className="flex w-full items-center gap-3 rounded-md px-3 py-3 text-left text-[13px] text-slate-500 hover:bg-blue-50 hover:text-red-600"
+                        className="flex w-full items-center gap-3 rounded-md px-3 py-3 text-left text-[13px] text-slate-500 hover:bg-red-50 hover:text-red-600"
                     >
                         <LogOut size={17} />
                         Logout
@@ -122,13 +122,13 @@ console.log("logout")
             <div className="h-screen min-w-0 md:ml-[240px]">
                 {/* Fixed Header */}
                 <header className="fixed left-0 right-0 top-0 z-20 flex h-[60px] items-center gap-4 border-b border-slate-100 bg-white px-4 sm:px-6 md:left-[240px]">
-                    <div className="flex h-9 w-full max-w-[320px] items-center gap-2 rounded-md border border-slate-200 px-3">
+                    {/* <div className="flex h-9 w-full max-w-[320px] items-center gap-2 rounded-md border border-slate-200 px-3">
                         <Search size={16} className="shrink-0 text-slate-400" />
                         <input
                             placeholder="Search employees..."
                             className="w-full bg-transparent text-xs outline-none placeholder:text-slate-400"
                         />
-                    </div>
+                    </div> */}
 
                     <div className="ml-auto flex items-center gap-3">
                         <button
@@ -152,15 +152,8 @@ console.log("logout")
                     </div>
                 </header>
 
-                {/* Page title below header */}
-                <div className="fixed left-0 right-0 top-[60px] z-10 border-b border-slate-100 bg-white px-6 py-3 md:left-[240px]">
-                    <h2 className="text-sm font-semibold text-slate-700">
-                        {activeItem?.label ?? "Employee Management"}
-                    </h2>
-                </div>
-
                 {/* Scrollable page content */}
-                <main className="mt-[108px] h-[calc(100vh-108px)] overflow-y-auto bg-[#f3f5fa] p-4 sm:p-6">
+                <main className="mt-[50px] h-[calc(100vh-48px)] overflow-y-auto p-4 sm:p-6">
                     {children}
                 </main>
 

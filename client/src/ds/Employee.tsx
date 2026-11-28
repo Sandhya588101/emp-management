@@ -15,3 +15,4 @@ export const updateEmployee = (id: string, data: any) =>
 
 export const deleteEmployee = (id: string) =>
   api.delete(`/employees/${id}`);
+
