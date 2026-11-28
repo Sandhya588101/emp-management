@@ -1,5 +1,5 @@
 
-import { useNavigate, useLocation, NavLink } from "react-router-dom";
+import { useNavigate, NavLink } from "react-router-dom";
 import {
     LayoutDashboard,
     Users,
@@ -8,7 +8,6 @@ import {
     Wallet,
     ChartNoAxesCombined,
     Settings,
-    Search,
     Bell,
     MessageCircle,
     Clock,
@@ -36,13 +35,13 @@ const navigation = [
 
 export default function Navbar({ onLogout, children }: NavbarProps) {
     const navigate = useNavigate();
-    const location = useLocation();
+    // const location = useLocation();
 
-    const activeItem = navigation.find(
-        (item) =>
-            location.pathname === item.path ||
-            location.pathname.startsWith(`${item.path}/`)
-    );
+    // const activeItem = navigation.find(
+    //     (item) =>
+    //         location.pathname === item.path ||
+    //         location.pathname.startsWith(`${item.path}/`)
+    // );
 
 
     const ui = useUI();
